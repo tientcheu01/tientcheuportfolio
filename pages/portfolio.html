@@ -25,6 +25,7 @@
                     <li><a href="services.html">Services</a></li>
                     <li><a href="experience.html">Parcours</a></li>
                     <li><a href="portfolio.html" class="active">Projets</a></li>
+                    <li><a href="distinctions.html">Distinctions</a></li>
                     <li><a href="gallery.html">Galerie</a></li>
                     <li><a href="contact.html">Contact</a></li>
                     <li class="theme-toggle"><i class="fas fa-moon"></i></li>
@@ -45,14 +46,71 @@
                 <button class="filter-btn active" data-filter="all">Tous</button>
                 <button class="filter-btn" data-filter="web">Web & SaaS</button>
                 <button class="filter-btn" data-filter="mobile">Mobile & IA</button>
+                <button class="filter-btn" data-filter="edtech">EdTech</button>
             </div>
 
             <div class="portfolio-grid">
+                <div class="portfolio-card show" data-category="edtech">
+                    <div class="portfolio-img carousel-img">
+                        <div class="carousel-track">
+                            <img src="../media/projects/learnmap-1.jpg" alt="LearnMap 1" class="active">
+                            <img src="../media/projects/learnmap-2.jpg" alt="LearnMap 2">
+                            <img src="../media/projects/learnmap-3.jpg" alt="LearnMap 3">
+                            <img src="../media/projects/learnmap-4.jpg" alt="LearnMap 4">
+                        </div>
+                        <button type="button" class="carousel-btn prev" aria-label="Photo précédente"><i class="fas fa-chevron-left"></i></button>
+                        <button type="button" class="carousel-btn next" aria-label="Photo suivante"><i class="fas fa-chevron-right"></i></button>
+                        <div class="carousel-dots">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-date">2026 • EdTech • 1er Prix SJI Innova</span>
+                        <h3>LearnMap — Porteur de projet</h3>
+                        <p>Compagnon intelligent d'orientation & d'apprentissage : bilan psychométrique scientifique combiné à un moteur d'IA générative. Chef de projet & développeur Frontend Flutter, équipe de 5 personnes, accompagné par Enovation Factory.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">IA</span>
+                        </div>
+                        <a href="https://learnmap.cm" target="_blank" rel="noopener noreferrer" class="venture-link">learnmap.cm <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="portfolio-card show" data-category="edtech">
+                    <div class="portfolio-img carousel-img">
+                        <div class="carousel-track">
+                            <img src="../media/projects/nextlearn-1.jpg" alt="NextLearn 1" class="active">
+                            <img src="../media/projects/nextlearn-2.jpg" alt="NextLearn 2">
+                            <img src="../media/projects/nextlearn-3.jpg" alt="NextLearn 3">
+                        </div>
+                        <button type="button" class="carousel-btn prev" aria-label="Photo précédente"><i class="fas fa-chevron-left"></i></button>
+                        <button type="button" class="carousel-btn next" aria-label="Photo suivante"><i class="fas fa-chevron-right"></i></button>
+                        <div class="carousel-dots">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-date">2026 • EdTech Multi-canal</span>
+                        <h3>NextLearn — Porteur de projet</h3>
+                        <p>Ressources pédagogiques & entraînement académique, optimisé pour le hors-ligne (cache Hive) : IA auto-hébergée pour quiz, synthèse audio et scanner OCR de documents.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">Firebase & Hive</span>
+                        </div>
+                        <a href="https://nextlearn.cm" target="_blank" rel="noopener noreferrer" class="venture-link">nextlearn.cm <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
                 <div class="portfolio-card show" data-category="web">
                     <div class="portfolio-img">
-                        <img src="../media/Capture d'écran 2025-11-12 141956.png" alt="Plateforme ALN">
+                        <img src="../media/projects/aln-plateforme.png" alt="Plateforme ALN">
                         <div class="portfolio-overlay">
-                            <a href="https://lnkd.in/guECUgf6" class="btn btn-outline" style="color:white; border-color:white;">Détails</a>
+                            <a href="https://alnisn.cm" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="color:white; border-color:white;">Visiter</a>
                         </div>
                     </div>
                     <div class="portfolio-content">
@@ -64,31 +122,13 @@
                             <span class="tech-tag">Laravel</span>
                             <span class="tech-tag">MySQL</span>
                         </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-card show" data-category="mobile">
-                    <div class="portfolio-img">
-                        <img src="../media/Finance Management - Mobile App.jpeg" alt="SmartWallet">
-                        <div class="portfolio-overlay">
-                            <a href="#" class="btn btn-outline" style="color:white; border-color:white;">APK</a>
-                        </div>
-                    </div>
-                    <div class="portfolio-content">
-                        <span class="portfolio-date">2026 • IA Finance</span>
-                        <h3>SmartWallet AI</h3>
-                        <p>Gestion financière intelligente avec scan de reçus (OCR) et conseils d'épargne via DeepSeek API.</p>
-                        <div class="tech-stack">
-                            <span class="tech-tag">Ionic</span>
-                            <span class="tech-tag">DeepSeek API</span>
-                            <span class="tech-tag">Tesseract</span>
-                        </div>
+                        <a href="https://alnisn.cm" target="_blank" rel="noopener noreferrer" class="venture-link">alnisn.cm <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
 
                 <div class="portfolio-card show" data-category="web">
                     <div class="portfolio-img">
-                        <img src="../media/Capture d'écran 2026-01-02 114135.png" alt="SGIPA">
+                        <img src="../media/projects/sgipa.png" alt="SGIPA">
                     </div>
                     <div class="portfolio-content">
                         <span class="portfolio-date">2025 • Industrie</span>
@@ -104,7 +144,10 @@
 
                 <div class="portfolio-card show" data-category="web">
                     <div class="portfolio-img">
-                        <img src="../media/Capture d'écran 2025-08-30 163043.png" alt="Boloungui">
+                        <img src="../media/projects/boloungui.png" alt="Boloungui">
+                        <div class="portfolio-overlay">
+                            <a href="https://boloungui.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="color:white; border-color:white;">Visiter</a>
+                        </div>
                     </div>
                     <div class="portfolio-content">
                         <span class="portfolio-date">2025 • Immobilier</span>
@@ -115,43 +158,80 @@
                             <span class="tech-tag">UI/UX</span>
                             <span class="tech-tag">API</span>
                         </div>
+                        <a href="https://boloungui.com" target="_blank" rel="noopener noreferrer" class="venture-link">boloungui.com <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </div>
 
                 <div class="portfolio-card show" data-category="web">
-                    <div class="portfolio-img">
-                        <img src="../media/Capture d'écran 2026-02-11 162134.png" alt="NextDoc">
+                    <div class="portfolio-img placeholder">
+                        <i class="fas fa-seedling"></i>
                         <div class="portfolio-overlay">
-                            <a href="https://nextdoc-tau.vercel.app/" class="btn btn-outline" style="color:white; border-color:white;">Visiter</a>
+                            <a href="../media/projects/fassiagro-pitch.mp4" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="color:white; border-color:white;">Voir le pitch</a>
                         </div>
                     </div>
                     <div class="portfolio-content">
-                        <span class="portfolio-date">2026 • Services Professionnels</span>
-                        <h3>NextDoc</h3>
-                        <p>Plateforme de création de documents professionnels sur mesure : CV, rapports, présentations, lettres et business plans. Combinaison d'expertise humaine et IA.</p>
+                        <span class="portfolio-date">2025 • Agri-Tech B2B • Finaliste Enovation Factory</span>
+                        <h3>FassiAgro</h3>
+                        <p>Plateforme B2B de mise en relation directe entre producteurs agricoles et acheteurs. Finaliste national (Top 44) Enovation Factory, juin 2025.</p>
                         <div class="tech-stack">
-                            <span class="tech-tag">Web Design</span>
-                            <span class="tech-tag">IA</span>
-                            <span class="tech-tag">Services</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-card show" data-category="mobile">
+                    <div class="portfolio-img carousel-img">
+                        <div class="carousel-track">
+                            <img src="../media/projects/poubellecoin-1.jpg" alt="PoubelleCoin AI 1" class="active">
+                            <img src="../media/projects/poubellecoin-2.jpg" alt="PoubelleCoin AI 2">
+                            <img src="../media/projects/poubellecoin-3.jpg" alt="PoubelleCoin AI 3">
+                            <img src="../media/projects/poubellecoin-4.jpg" alt="PoubelleCoin AI 4">
+                            <img src="../media/projects/poubellecoin-5.jpg" alt="PoubelleCoin AI 5">
+                            <img src="../media/projects/poubellecoin-6.jpg" alt="PoubelleCoin AI 6">
+                        </div>
+                        <button type="button" class="carousel-btn prev" aria-label="Photo précédente"><i class="fas fa-chevron-left"></i></button>
+                        <button type="button" class="carousel-btn next" aria-label="Photo suivante"><i class="fas fa-chevron-right"></i></button>
+                        <div class="carousel-dots">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <span class="portfolio-date">2026 • Green Tech & IA • Vainqueur Hackathon</span>
+                        <h3>PoubelleCoin AI</h3>
+                        <p>Gestion intelligente des déchets (tri, collecte, valorisation). Vainqueur du hackathon "Codons pour la planète" de l'Orange Digital Center (région Centre).</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Design System</span>
+                            <span class="tech-tag">IA Environnementale</span>
                         </div>
                     </div>
                 </div>
 
                 <div class="portfolio-card show" data-category="web">
-                    <div class="portfolio-img">
-                        <img src="../media/Capture d'écran 2026-02-11 162202.png" alt="SJI Innova">
-                        <div class="portfolio-overlay">
-                            <a href="https://campus-event-three.vercel.app/" class="btn btn-outline" style="color:white; border-color:white;">Visiter</a>
+                    <div class="portfolio-img carousel-img">
+                        <div class="carousel-track">
+                            <img src="../media/projects/tanty-1.jpg" alt="TANTY Digital 1" class="active">
+                            <img src="../media/projects/tanty-2.jpg" alt="TANTY Digital 2">
+                            <img src="../media/projects/tanty-3.jpg" alt="TANTY Digital 3">
+                            <img src="../media/projects/tanty-4.jpg" alt="TANTY Digital 4">
+                        </div>
+                        <button type="button" class="carousel-btn prev" aria-label="Photo précédente"><i class="fas fa-chevron-left"></i></button>
+                        <button type="button" class="carousel-btn next" aria-label="Photo suivante"><i class="fas fa-chevron-right"></i></button>
+                        <div class="carousel-dots">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
                         </div>
                     </div>
                     <div class="portfolio-content">
-                        <span class="portfolio-date">2026 • Événement Académique</span>
-                        <h3>Prix SJI INNOVA 2026</h3>
-                        <p>Site web du concours d'innovation de l'Université Saint Jean Ingénieur. Plateforme valorisant l'innovation, l'entrepreneuriat et l'esprit créatif des étudiants.</p>
+                        <span class="portfolio-date">2025 • ERP d'Entreprise • NTFOODS SARL</span>
+                        <h3>TANTY Digital (SIGCV)</h3>
+                        <p>Système Intégré de Gestion Commerciale et des Ventes : app Flutter terrain (facturation, pré-commandes) + console web Angular + backend Spring Boot (Clean Architecture/DDD).</p>
                         <div class="tech-stack">
-                            <span class="tech-tag">Event Website</span>
-                            <span class="tech-tag">UI/UX</span>
-                            <span class="tech-tag">Responsive</span>
+                            <span class="tech-tag">Spring Boot</span>
+                            <span class="tech-tag">Angular</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">PostgreSQL</span>
                         </div>
                     </div>
                 </div>

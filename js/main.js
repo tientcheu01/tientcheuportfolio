@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // 1. TYPING EFFECT (amélioré avec curseur)
     // =========================================
     const textElement = document.querySelector('.typing-text');
-    const texts = ["Développeur web", "Développeur Mobile", "Leader associatif", "Jeune entrepreneur"];
+    const texts = ["Développeur Fullstack", "Développeur Mobile", "Co-fondateur EdTech", "Leader associatif", "Jeune entrepreneur"];
     let count = 0;
     let index = 0;
     let currentText = "";
@@ -282,6 +282,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // =========================================
+    // 10b. TIMELINE HORIZONTAL SCROLL + NAV ARROWS
+    // =========================================
+    document.querySelectorAll('.timeline-wrapper').forEach(wrapper => {
+        const track = wrapper.querySelector('.timeline');
+        const prev = wrapper.querySelector('.timeline-nav.prev');
+        const next = wrapper.querySelector('.timeline-nav.next');
+        if (!track) return;
+        if (prev) prev.addEventListener('click', () => {
+            track.scrollBy({ left: -330, behavior: 'smooth' });
+        });
+        if (next) next.addEventListener('click', () => {
+            track.scrollBy({ left: 330, behavior: 'smooth' });
+        });
+    });
+
+    // =========================================
     // 11. COUNTER ANIMATION (Stats)
     // =========================================
     const counterObserver = new IntersectionObserver((entries) => {
@@ -338,6 +354,47 @@ document.addEventListener('DOMContentLoaded', () => {
             header.classList.add('reveal');
             revealObserver.observe(header);
         }
+    });
+
+    // =========================================
+    // 14. PROJECT PHOTO CAROUSELS (swipe + arrows + dots)
+    // =========================================
+    document.querySelectorAll('.carousel-img').forEach(carousel => {
+        const imgs = Array.from(carousel.querySelectorAll('.carousel-track img'));
+        const dots = Array.from(carousel.querySelectorAll('.carousel-dots .dot'));
+        const prevBtn = carousel.querySelector('.carousel-btn.prev');
+        const nextBtn = carousel.querySelector('.carousel-btn.next');
+        if (imgs.length < 2) return;
+        let index = 0;
+
+        function show(i) {
+            index = (i + imgs.length) % imgs.length;
+            imgs.forEach((img, n) => img.classList.toggle('active', n === index));
+            dots.forEach((d, n) => d.classList.toggle('active', n === index));
+        }
+
+        if (prevBtn) prevBtn.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); show(index - 1); });
+        if (nextBtn) nextBtn.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); show(index + 1); });
+        dots.forEach((dot, n) => dot.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); show(n); }));
+
+        let startX = 0;
+        let isDragging = false;
+        carousel.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; isDragging = true; }, { passive: true });
+        carousel.addEventListener('touchend', (e) => {
+            if (!isDragging) return;
+            isDragging = false;
+            const dx = e.changedTouches[0].clientX - startX;
+            if (Math.abs(dx) > 35) show(index + (dx < 0 ? 1 : -1));
+        });
+
+        carousel.addEventListener('mousedown', (e) => { startX = e.clientX; isDragging = true; e.preventDefault(); });
+        carousel.addEventListener('mouseup', (e) => {
+            if (!isDragging) return;
+            isDragging = false;
+            const dx = e.clientX - startX;
+            if (Math.abs(dx) > 35) show(index + (dx < 0 ? 1 : -1));
+        });
+        carousel.addEventListener('mouseleave', () => { isDragging = false; });
     });
 
 });
